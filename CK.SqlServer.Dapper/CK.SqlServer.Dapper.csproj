@@ -3,8 +3,8 @@
     <TargetFramework>net10.0</TargetFramework>
   </PropertyGroup>
   <ItemGroup>
-    <PackageReference Include="CK.StObj.Model" Version="37.0.0-0.uc.5" />
-    <PackageReference Include="CK.SqlServer" Version="15.0.0-0.uc.5" />
+    <PackageReference Include="CK.StObj.Model" Version="37.0.0-0.uc-linux.0.ci.145" />
+    <PackageReference Include="CK.SqlServer" Version="15.0.0-0.uc-linux.0.ci.7" />
     <PackageReference Include="CK.Dapper" Version="2.1.5" />
   </ItemGroup>
 </Project>
